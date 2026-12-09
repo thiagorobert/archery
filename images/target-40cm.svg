@@ -1,0 +1,94 @@
+<svg viewBox="0 0 440 440" xmlns="http://www.w3.org/2000/svg">
+  <!-- Target face 40cm with accurate ring dimensions and colors -->
+  <!-- Overall viewBox: 440x440 to include 20px margin around 400px target -->
+  
+  <!-- White rings (outermost) -->
+  <circle cx="220" cy="220" r="200" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+  <circle cx="220" cy="220" r="180" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+  
+  <!-- Black rings -->
+  <circle cx="220" cy="220" r="160" fill="#000000" stroke="#000000" stroke-width="2"/>
+  <circle cx="220" cy="220" r="140" fill="#000000" stroke="#000000" stroke-width="1"/>
+  
+  <!-- Blue rings -->
+  <circle cx="220" cy="220" r="120" fill="#0066CC" stroke="#000000" stroke-width="2"/>
+  <circle cx="220" cy="220" r="100" fill="#0066CC" stroke="#000000" stroke-width="1"/>
+  
+  <!-- Red rings -->
+  <circle cx="220" cy="220" r="80" fill="#CC0000" stroke="#000000" stroke-width="2"/>
+  <circle cx="220" cy="220" r="60" fill="#CC0000" stroke="#000000" stroke-width="1"/>
+  
+  <!-- Gold rings (innermost) -->
+  <circle cx="220" cy="220" r="40" fill="#FFD700" stroke="#000000" stroke-width="2"/>
+  <circle cx="220" cy="220" r="20" fill="#FFD700" stroke="#000000" stroke-width="1"/>
+  
+  <!-- X-ring (2cm diameter = 10px radius at this scale) -->
+  <circle cx="220" cy="220" r="10" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="2,2"/>
+  
+  <!-- Score numbers positioned in ring centers -->
+  <!-- Ring 1 -->
+  <text x="220" y="410" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#000000">1</text>
+  <text x="220" y="30" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#000000">1</text>
+  <text x="30" y="220" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#000000">1</text>
+  <text x="410" y="220" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#000000">1</text>
+  
+  <!-- Ring 2 -->
+  <text x="220" y="390" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#000000">2</text>
+  <text x="220" y="50" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#000000">2</text>
+  <text x="50" y="220" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#000000">2</text>
+  <text x="390" y="220" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#000000">2</text>
+  
+  <!-- Ring 3 -->
+  <text x="220" y="370" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">3</text>
+  <text x="220" y="70" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">3</text>
+  <text x="70" y="220" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">3</text>
+  <text x="370" y="220" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">3</text>
+  
+  <!-- Ring 4 -->
+  <text x="220" y="350" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">4</text>
+  <text x="220" y="90" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">4</text>
+  <text x="90" y="220" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">4</text>
+  <text x="350" y="220" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">4</text>
+  
+  <!-- Ring 5 -->
+  <text x="220" y="330" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">5</text>
+  <text x="220" y="110" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">5</text>
+  <text x="110" y="220" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">5</text>
+  <text x="330" y="220" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">5</text>
+  
+  <!-- Ring 6 -->
+  <text x="220" y="310" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#FFFFFF">6</text>
+  <text x="220" y="130" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#FFFFFF">6</text>
+  <text x="130" y="220" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#FFFFFF">6</text>
+  <text x="310" y="220" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#FFFFFF">6</text>
+  
+  <!-- Ring 7 -->
+  <text x="220" y="290" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#FFFFFF">7</text>
+  <text x="220" y="150" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#FFFFFF">7</text>
+  <text x="150" y="220" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#FFFFFF">7</text>
+  <text x="290" y="220" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#FFFFFF">7</text>
+  
+  <!-- Ring 8 -->
+  <text x="220" y="270" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="6" font-weight="bold" fill="#FFFFFF">8</text>
+  <text x="220" y="170" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="6" font-weight="bold" fill="#FFFFFF">8</text>
+  <text x="170" y="220" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="6" font-weight="bold" fill="#FFFFFF">8</text>
+  <text x="270" y="220" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="6" font-weight="bold" fill="#FFFFFF">8</text>
+  
+  <!-- Ring 9 -->
+  <text x="220" y="250" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="4" font-weight="bold" fill="#000000">9</text>
+  <text x="220" y="190" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="4" font-weight="bold" fill="#000000">9</text>
+  <text x="190" y="220" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="4" font-weight="bold" fill="#000000">9</text>
+  <text x="250" y="220" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="4" font-weight="bold" fill="#000000">9</text>
+  
+  <!-- Ring 10 and X -->
+  <text x="220" y="235" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#000000">10</text>
+  <text x="220" y="205" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#000000">10</text>
+  <text x="205" y="220" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#000000">10</text>
+  <text x="235" y="220" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#000000">10</text>
+  
+  <!-- X mark in center -->
+  <text x="220" y="225" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#000000">X</text>
+  
+  <!-- Title and dimensions -->
+  <text x="220" y="15" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#000000">40cm Target Face</text>
+</svg>
