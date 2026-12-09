@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="About AIrcherlog, an archery score tracker that runs in your browser."
+    />
+    <title>About · AIrcherlog</title>
+    <!-- Relative URLs: this page works under any base path (/ or /archery/) -->
+    <link rel="icon" type="image/png" href="../icons/icon-96x96.png" />
+    <style>
+      :root {
+        --bg: #fbfaf8;
+        --fg: #1c1b1a;
+        --muted: #6b6862;
+        --rule: #e7e4df;
+        --accent: #c2410c;
+        --ring-outer: #e7e4df;
+        --ring-mid: #60a5fa;
+        --ring-inner: #ef4444;
+        --gold: #facc15;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #141413;
+          --fg: #ecebe8;
+          --muted: #9c9891;
+          --rule: #2b2a28;
+          --accent: #fb923c;
+          --ring-outer: #3a3936;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font-family:
+          system-ui,
+          -apple-system,
+          'Segoe UI',
+          Roboto,
+          'Helvetica Neue',
+          Arial,
+          sans-serif;
+        font-size: 1.0625rem;
+        line-height: 1.7;
+      }
+      main {
+        max-width: 38rem;
+        margin: 0 auto;
+        padding: 2.5rem 1.5rem 4rem;
+      }
+      @media (min-width: 40rem) {
+        main {
+          padding-top: 5rem;
+        }
+      }
+      .back {
+        display: inline-block;
+        color: var(--muted);
+        text-decoration: none;
+        font-size: 0.9375rem;
+        padding: 0.25rem 0;
+      }
+      .back:hover,
+      .back:focus-visible {
+        color: var(--fg);
+      }
+      .mark {
+        display: block;
+        width: 2.75rem;
+        height: 2.75rem;
+        margin: 3rem 0 1.25rem;
+      }
+      h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+        letter-spacing: -0.02em;
+        font-weight: 700;
+        margin: 0 0 2rem;
+      }
+      p {
+        margin: 0 0 1.375rem;
+      }
+      .signoff {
+        margin-top: 2.5rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--rule);
+        color: var(--muted);
+      }
+      a {
+        color: var(--accent);
+        text-underline-offset: 0.2em;
+      }
+      a:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+        border-radius: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a class="back" href="../" data-testid="about-back-link"
+        >← Back to the app</a
+      >
+
+      <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="23" fill="var(--ring-outer)" />
+        <circle cx="24" cy="24" r="17" fill="var(--ring-mid)" />
+        <circle cx="24" cy="24" r="11" fill="var(--ring-inner)" />
+        <circle cx="24" cy="24" r="5" fill="var(--gold)" />
+      </svg>
+
+      <h1>About AIrcherlog</h1>
+
+      <p>
+        I started this app in September 2025, right when I began building with
+        Claude Code. The tools were capable, but nothing like what they became
+        after the November 2025 inflection point. So I made up for it the way a
+        lot of us did back then: a whole cast of AI agents (a researcher, a
+        project manager, a software engineer, a QA engineer, a release
+        engineer), each with its own playbook and paperwork. It mostly worked.
+        Then I put it away.
+      </p>
+
+      <p>
+        In December 2026 I picked it back up. With today's tools most of that
+        ceremony wasn't needed anymore, so I stripped it down. This version runs
+        entirely in your browser, keeps your data on your device, and is hosted
+        for free on GitHub Pages.
+      </p>
+
+      <p>
+        It's an archery score tracker: tap where your arrows land, and it scores
+        them and shows how tight your groups are.
+      </p>
+
+      <p class="signoff">— Thiago · one of a few things I've been building.</p>
+    </main>
+  </body>
+</html>
