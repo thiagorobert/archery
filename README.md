@@ -5,4 +5,4 @@ Archery score tracker, served at https://blog.thiago.pub/archery/.
 This repository only holds the built app (local mode: all data stays in the
 browser). It is published automatically; do not edit it by hand.
 
-Built from source commit `636b535e65d8e5381f320a1231b666db42cdc4b5`.
+Built from source commit `e974d5578204c47d4c3839da41f2d58be65e2096`.
