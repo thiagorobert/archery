@@ -1,0 +1,46 @@
+{
+  "name": "archery-app",
+  "private": true,
+  "version": "0.1.13",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "build:pages": "VITE_DATA_MODE=local VITE_BASE_PATH=/archery/ npm run build",
+    "build:pages:darts": "VITE_SPORT=darts VITE_DATA_MODE=local VITE_BASE_PATH=/darts/ npm run build",
+    "lint": "eslint .",
+    "format": "prettier --write src/",
+    "format:check": "prettier --check src/",
+    "preview": "vite preview",
+    "test": "tsx --tsconfig tsconfig.app.json --test src/utils/*.test.ts src/localMode/*.test.ts src/sport/*.test.ts src/sport/darts/*.test.ts src/components/photos/*.test.ts",
+    "outdated": "check-outdated"
+  },
+  "dependencies": {
+    "lucide-react": "^0.548.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.9.4",
+    "recharts": "^3.3.0",
+    "styled-components": "^6.1.19"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.33.0",
+    "@types/react": "^19.1.10",
+    "@types/react-dom": "^19.1.7",
+    "@vitejs/plugin-react": "^5.0.0",
+    "check-outdated": "^2.13.0",
+    "eslint": "^9.33.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "fake-indexeddb": "^6.2.9",
+    "globals": "^16.3.0",
+    "knip": "^5.65.0",
+    "prettier": "^3.6.2",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.2",
+    "typescript-eslint": "^8.39.1",
+    "vite": "^7.1.2",
+    "vite-plugin-pwa": "^1.1.0",
+    "workbox-window": "^7.3.0"
+  }
+}

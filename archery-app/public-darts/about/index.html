@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="About Darts, a darts practice tracker that runs in your browser."
+    />
+    <title>About · Darts</title>
+    <!-- Relative URLs: this page works under any base path (/darts/) -->
+    <link rel="icon" type="image/png" href="../icons/icon-96x96.png" />
+    <style>
+      :root {
+        --bg: #fbfaf8;
+        --fg: #1c1b1a;
+        --muted: #6b6862;
+        --rule: #e7e4df;
+        --accent: #c2410c;
+        --ring-outer: #1f1f1f;
+        --ring-mid: #f3e6c4;
+        --ring-inner: #1b7a3a;
+        --gold: #d62828;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #141413;
+          --fg: #ecebe8;
+          --muted: #9c9891;
+          --rule: #2b2a28;
+          --accent: #fb923c;
+          --ring-outer: #3a3936;
+          --ring-mid: #d9cba8;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font-family:
+          system-ui,
+          -apple-system,
+          'Segoe UI',
+          Roboto,
+          'Helvetica Neue',
+          Arial,
+          sans-serif;
+        font-size: 1.0625rem;
+        line-height: 1.7;
+      }
+      main {
+        max-width: 38rem;
+        margin: 0 auto;
+        padding: 2.5rem 1.5rem 4rem;
+      }
+      @media (min-width: 40rem) {
+        main {
+          padding-top: 5rem;
+        }
+      }
+      .back {
+        display: inline-block;
+        color: var(--muted);
+        text-decoration: none;
+        font-size: 0.9375rem;
+        padding: 0.25rem 0;
+      }
+      .back:hover,
+      .back:focus-visible {
+        color: var(--fg);
+      }
+      .mark {
+        display: block;
+        width: 2.75rem;
+        height: 2.75rem;
+        margin: 3rem 0 1.25rem;
+      }
+      h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+        letter-spacing: -0.02em;
+        font-weight: 700;
+        margin: 0 0 2rem;
+      }
+      p {
+        margin: 0 0 1.375rem;
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem 1.25rem;
+        margin-top: 2rem;
+      }
+      .links a {
+        text-decoration: none;
+      }
+      .links a:hover {
+        text-decoration: underline;
+      }
+      .signoff {
+        margin-top: 2.5rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--rule);
+        color: var(--muted);
+      }
+      a {
+        color: var(--accent);
+        text-underline-offset: 0.2em;
+      }
+      a:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+        border-radius: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a class="back" href="../" data-testid="about-back-link"
+        >← Back to the app</a
+      >
+
+      <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="23" fill="var(--ring-outer)" />
+        <circle cx="24" cy="24" r="18" fill="var(--ring-mid)" />
+        <circle cx="24" cy="24" r="7" fill="var(--ring-inner)" />
+        <circle cx="24" cy="24" r="3" fill="var(--gold)" />
+      </svg>
+
+      <h1>About Darts</h1>
+
+      <p>
+        I like playing darts. I already had an
+        <a href="../../archery/" data-testid="about-archery-link">archery app</a>:
+        tap where your arrow lands, and it scores it and shows how tight your
+        groups are. One evening it hit me that a dartboard is just another
+        target.
+      </p>
+
+      <p>
+        So I repurposed it. Same app, new face: a dartboard instead of rings, 501
+        and 301 instead of ends, and stats that matter for darts, like your
+        three-dart average, your checkout rate, and how close you land to what
+        you were aiming at.
+      </p>
+
+      <p>
+        And Cricket, the game I actually play most with friends: close 20
+        down to 15 and the bull, and score on the ones they haven't closed.
+        Pass the phone around, up to four of you, or play it alone and try to
+        close everything in fewer darts than last time.
+      </p>
+
+      <p>
+        Like the archery version, it runs entirely in your browser and keeps
+        your games on your device.
+      </p>
+
+      <p class="links">
+        <a
+          href="https://github.com/thiagorobert/archery/tree/source"
+          data-testid="about-source-link"
+          >Source</a
+        >
+      </p>
+
+      <p class="signoff">— Thiago · one of a few things I've been building.</p>
+    </main>
+  </body>
+</html>
