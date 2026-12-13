@@ -91,6 +91,18 @@
       p {
         margin: 0 0 1.375rem;
       }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem 1.25rem;
+        margin-top: 2rem;
+      }
+      .links a {
+        text-decoration: none;
+      }
+      .links a:hover {
+        text-decoration: underline;
+      }
       .signoff {
         margin-top: 2.5rem;
         padding-top: 1.5rem;
@@ -148,6 +160,14 @@
       <p>
         It has a sibling now: the same app with a dartboard, for
         <a href="../../darts/" data-testid="about-darts-link">darts</a>.
+      </p>
+
+      <p class="links">
+        <a
+          href="https://github.com/thiagorobert/archery/tree/source"
+          data-testid="about-source-link"
+          >Source</a
+        >
       </p>
 
       <p class="signoff">— Thiago · one of a few things I've been building.</p>
